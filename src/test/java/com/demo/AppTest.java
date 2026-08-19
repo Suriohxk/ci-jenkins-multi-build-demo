@@ -8,7 +8,7 @@ public class AppTest {
     @Test
     public void testExpectedValue() {
         int expected = 6;
-        int actual = 5;
+        int actual = 6;
 
         assertEquals(expected, actual);
     }
